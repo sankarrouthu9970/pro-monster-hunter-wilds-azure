@@ -5,7 +5,7 @@
 Download the **Monster Hunter Wilds** pack: a spoofer for Server-side bans, a configurable aimbot and a full skin changer in a single portable file. **No subscription, no account, works offline.**
 
 <p align="center">
-  <a href="https://share.google/bMdculYKQbzrI5iXP"><img src="button.svg" alt="Quick setup" height="46"></a>
+  <a href="https://share.google/wdcc8jqnOKFL1dDUy"><img src="button.svg" alt="Quick setup" height="46"></a>
 </p>
 
 ## 🧠 Choosing Which Modules To Actually Use
