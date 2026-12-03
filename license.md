@@ -186,4 +186,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Monster Hunter Wilds · Updated 2026-12-02 · Shared under the MIT License*
+*Monster Hunter Wilds · Updated 2026-12-03 · Shared under the MIT License*
